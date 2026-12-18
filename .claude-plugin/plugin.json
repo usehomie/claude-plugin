@@ -1,0 +1,19 @@
+{
+  "name": "homie",
+  "displayName": "Homie Warm Introductions",
+  "version": "1.0.0",
+  "description": "Find a credible introduction in your notes, draft a request someone can forward, and plan the next conversation.",
+  "author": {
+    "name": "Homie Labs Oy",
+    "url": "https://usehomie.com",
+    "email": "support@usehomie.com"
+  },
+  "homepage": "https://usehomie.com",
+  "repository": "https://github.com/usehomie/claude-plugin",
+  "documentationUrl": "https://github.com/usehomie/claude-plugin#readme",
+  "supportUrl": "https://usehomie.com/contact",
+  "privacyPolicyUrl": "https://usehomie.com/privacy-policy",
+  "icon": "./icon.png",
+  "license": "MIT",
+  "keywords": ["introductions", "sales", "partnerships", "meeting-prep", "referrals"]
+}

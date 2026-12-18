@@ -1,0 +1,8 @@
+{
+  "name": "usehomie",
+  "owner": { "name": "Homie Labs Oy" },
+  "metadata": { "description": "Homie skills for planning warm introductions and preparing for referred meetings." },
+  "plugins": [
+    { "name": "homie", "source": "./" }
+  ]
+}
