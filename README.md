@@ -26,37 +26,27 @@ The outline comes first. Hold off at Harbor and coordinate a single check at Ced
 
 | Skill | What to give Claude | What you get |
 | --- | --- | --- |
-| `/homie:find-intro` | A target, a goal and relationship notes | The best supported route, an alternative if one exists and a question to resolve any gap |
-| `/homie:account-map` | Notes from different people about one account | A map of who knows whom, who owns the decision and whose role still needs checking |
-| `/homie:draft-intro` | The people involved, a useful reason to meet and optionally a sample of your writing | A private request and a separate note to forward |
-| `/homie:meeting-prep` | A meeting objective, past notes and any promises you made | An opening, questions grounded in the notes and a concrete next step |
-| `/homie:pipeline` | A short list of accounts, contacts and recent activity | A prioritized plan that catches duplicate asks and respects declined introductions |
+| Find an introduction | A target, a goal and relationship notes | The best supported route, an alternative if one exists and a question to resolve any gap |
+| Map an account | Notes from different people about one account | A map of who knows whom, who owns the decision and whose role still needs checking |
+| Draft an introduction | The people involved, a useful reason to meet and optionally a sample of your writing | A private request and a separate note to forward |
+| Prepare for a meeting | A meeting objective, past notes and any promises you made | An opening, questions grounded in the notes and a concrete next step |
+| Review a pipeline | A short list of accounts, contacts and recent activity | A prioritized plan that catches duplicate asks and respects declined introductions |
 
-Use the commands in Claude Code or describe the task in your own words in Claude. You can use initials or role labels in place of names.
-
-## Install in Claude Code
-
-From a local copy of this folder, start a session with `claude --plugin-dir .`. To install from the published Homie repository, run this command inside Claude Code.
-
-```text
-/plugin install homie --marketplace usehomie/claude-plugin
-```
+Describe your task in your own words. You can use initials or role labels in place of names.
 
 ## Troubleshooting
 
-If a command is missing, check that Homie is enabled in `/plugin` and start a fresh session. If Claude cannot identify an introduction route, include a concrete example of how each pair knows each other. The examples above work without signing into Homie.
+If Claude cannot identify an introduction route, include a concrete example of how each pair knows each other. The examples above work without signing into Homie.
 
 For help or to report a security concern, [contact Homie](https://usehomie.com/contact). Include the plugin version and a fictional example. Leave customer notes out of support requests.
 
 ## Plugin privacy policy
 
-These five skills work only with the context you provide to Claude. No Homie account is required. The bundle includes no MCP server, hooks, executable code or external data connections. It cannot search a Homie workspace, fetch profiles, update a CRM or send messages.
+These five skills work only with the context you provide to Claude. No Homie account is required. It cannot search a Homie workspace, fetch profiles, update a CRM or send messages.
 
 Claude uses the details you supply for the task, which may include names, roles, relationship notes or writing samples. Share only what you are authorized to use. Leave out private contact details and review drafts before sharing.
 
-The plugin sends no data to Homie or other external services. Homie Labs Oy receives and retains no conversation content through the plugin. Claude processes the conversation under your plan and organization settings. See [Anthropic’s privacy policy](https://www.anthropic.com/legal/privacy) for details. If you separately visit our website or contact support, [Homie’s privacy policy](https://usehomie.com/privacy-policy) applies.
-
-[Homie](https://usehomie.com) · [Support](https://usehomie.com/contact)
+The plugin sends no data to Homie or other external services. Homie Labs Oy receives and retains no conversation content through the plugin. Claude processes the conversation according to your plan and your organization’s policies. See [Anthropic’s privacy policy](https://www.anthropic.com/legal/privacy) for details. If you separately visit our website or contact support, [Homie’s privacy policy](https://usehomie.com/privacy-policy) applies.
 
 ## License
 
